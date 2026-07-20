@@ -1,0 +1,3 @@
+@mixin transicion-suave($tiempo) {
+    transition: all $tiempo ease;
+}

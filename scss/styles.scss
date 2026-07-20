@@ -1,0 +1,11 @@
+@use "variables";
+@use "mixins";
+
+
+@use "layout";
+@use "animaciones";
+
+
+body {
+    background-color: variables.$color-fondo;
+}

@@ -1,0 +1,7 @@
+@mixin transicion-suave($tiempo) {
+    transition: all $tiempo ease;
+}
+
+.card-dinamica {
+    @include transicion-suave(0.4s);
+}

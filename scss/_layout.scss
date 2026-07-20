@@ -1,0 +1,186 @@
+@use 'sass:color';
+@use 'variables';
+
+.navbar-abstracta {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    z-index: 1030 !important;
+}
+
+.hero-abstracto {
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('../assets/img/fondo-hero.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: #ffffff;
+    
+    .hero-content {
+        max-width: 800px;
+        
+        h1 {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        p {
+            color: rgba(255, 255, 255, 0.85);
+        }
+    }
+}
+
+.btn-delicado {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 0.75rem 2rem;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    background: transparent;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+%titulo-conceptual {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.seccion-abstracta {
+    margin-top: 6rem;
+    margin-bottom: 6rem;
+    
+    h2 {
+        @extend %titulo-conceptual;
+    }
+}
+
+.contenedor-foto-perfil {
+    position: relative;
+    padding: 1rem;
+
+    .foto-perfil-abstracta {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 4px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        transition: transform 0.5s ease;
+        z-index: 2;
+        position: relative;
+
+        &:hover {
+            transform: scale(1.02);
+        }
+    }
+
+   
+    .decoracion-borde {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 80%;
+        height: 80%;
+        border: 2px solid #1a1a1a; // Borde oscuro
+        border-radius: 4px;
+        z-index: 1; // Va detrás de la foto
+        transform: translate(-15px, 15px); // Lo desplazamos hacia abajo y la izquierda
+    }
+}
+
+.card-servicio {
+    background-color: #fcfcfc;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    transition: all 0.4s ease;
+
+    .numero-servicio {
+        font-family: monospace;
+        font-size: 1.2rem;
+        color: #888888;
+    }
+
+    &:hover {
+        background-color: #ffffff;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        border-color: rgba(0, 0, 0, 0.1);
+        transform: translateY(-5px);
+    }
+}
+
+.nav-pills-abstractas {
+    gap: 1rem;
+    
+    .nav-link {
+        color: #888888;
+        border: 1px solid rgba(0, 0, 0, 0.08);
+        background-color: transparent;
+        border-radius: 0; // Bordes rectos minimalistas
+        padding: 0.6rem 1.8rem;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+        transition: all 0.3s ease;
+
+        &:hover {
+            color: #111111;
+            border-color: #111111;
+            background-color: transparent;
+        }
+
+        &.active {
+            background-color: #111111 !important;
+            color: #ffffff !important;
+            border-color: #111111;
+        }
+    }
+}
+
+.item-galeria {
+    overflow: hidden;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    height: 380px;
+
+    .foto-portafolio {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+        object-position: center; 
+        transition: transform 0.5s ease;
+
+        &:hover {
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+    }
+}
+
+.formulario-minimalista {
+    .minimal-input {
+        background-color: #fafafa;
+        border: none;
+        border-bottom: 2px solid #e5e5e5;
+        border-radius: 0;
+        padding: 0.8rem 0.5rem;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+
+        &:focus {
+            background-color: #ffffff;
+            box-shadow: none;
+            border-bottom-color: #111111;
+        }
+    }
+}
